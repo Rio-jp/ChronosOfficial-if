@@ -27,9 +27,9 @@ export default function Hero() {
                     {t.hero.subtitle}
                 </p>
                 <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-                    <button className="rounded-full bg-white px-8 py-3 text-lg font-semibold text-black transition hover:bg-gray-200">
+                    <a href="https://github.com/Rio-jp/ChronosOfficial-if/releases/latest/download/Chronos-Setup.exe" className="rounded-full bg-white px-8 py-3 text-lg font-semibold text-black transition hover:bg-gray-200">
                         {t.hero.download}
-                    </button>
+                    </a>
                     <Link
                         href="#features"
                         className="rounded-full border border-white/20 bg-white/5 px-8 py-3 text-lg font-semibold text-white backdrop-blur-sm transition hover:bg-white/10"

@@ -64,7 +64,7 @@ const translations: Record<Language, Translations> = {
         hero: {
             title: "Chronos",
             subtitle: "完全ローカル。爆速動作。究極のセキュリティ。\n複数プロジェクト管理のための次世代ガントチャート。",
-            download: "今すぐダウンロード",
+            download: "Windows x64 版をダウンロード",
             learnMore: "詳しく見る",
         },
         features: {
@@ -309,7 +309,7 @@ const translations: Record<Language, Translations> = {
         hero: {
             title: "Chronos",
             subtitle: "Local-First. Instant Speed. Ultimate Security.\nThe next generation Gantt chart for multi-project management.",
-            download: "Download Now",
+            download: "Download for Windows x64",
             learnMore: "Learn More",
         },
         features: {

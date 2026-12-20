@@ -36,9 +36,9 @@ export default function Navbar() {
                     >
                         {language === "ja" ? "English" : "日本語"}
                     </button>
-                    <button className="rounded-full bg-white/10 px-4 py-2 text-sm font-medium text-white transition hover:bg-white/20">
+                    <a href="https://github.com/Rio-jp/ChronosOfficial-if/releases/latest/download/Chronos-Setup.exe" className="rounded-full bg-white/10 px-4 py-2 text-sm font-medium text-white transition hover:bg-white/20">
                         {t.nav.download}
-                    </button>
+                    </a>
                 </div>
             </div>
         </nav>
