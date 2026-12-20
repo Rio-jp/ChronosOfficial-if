@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
-  "notes": "Chronos Next v0.1.0 (Windows x64)",
-  "pub_date": "2026-12-20T10:33:38.222Z",
+  "version": "0.1.1",
+  "notes": "Chronos v0.1.1 (Windows x64)",
+  "pub_date": "2026-12-20T10:59:05.169Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDFaWjRMdzJacGg2Z05iOXUwTWsyajBmTUc5UmlVS2d1NmxwUWwzd0JmUnJiQkRzZ0R3bXF2UmdLOGxqZ1ZkUkp3ZEdnaEcxMDNSTXlNY2ZUTDcwTEoxNEFNc1BiYXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyNzQ5CWZpbGU6Q2hyb25vcyBOZXh0XzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMAp4eDBJa1NEa2lKSktFMkRCZ25Bem9RbzhkNkhCMVluaVA5aHozVnpKSVhWMDFsWjY0SE1QOGtMaE4rRTNqMFlSRGk4RWQvaHNzOUo4RE9VR2EzalJEdz09Cg==",
-      "url": "https://github.com/Rio-jp/ChronosOfficial-if/releases/download/v0.1.0/Chronos-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDFaWjRMdzJacHVlREp6UGFDM292azh4OU5NU29qOGZDV3JaTVozVU0yVHdTMk93ZjY1dEJKb1RUYTZ3Y3ZhRXh2dzY5MlZyTEdQa05iRS9LUWNqUDlOMTE2TTZoeGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY0MzQ0CWZpbGU6Q2hyb25vc18wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKczJ1U0hmcHljR0RDcG1POHFudzkyQWJPRlBvTjVsczJ6bXc2MnJJdkE5R1JqTlR1RFM4RHZsUDVMK3R3QjJoRlhFS3dkN2tXd1RiTHp4VGRVaFc3RGc9PQo=",
+      "url": "https://github.com/Rio-jp/ChronosOfficial-if/releases/download/v0.1.1/Chronos-Setup.exe"
     }
   }
 }
