@@ -59,7 +59,7 @@ const translations: Record<Language, Translations> = {
     ja: {
         nav: {
             features: "機能",
-            screenshots: "スクリーンショット",
+            screenshots: "画面を見る",
             useCases: "活用事例",
             download: "ダウンロード",
         },
@@ -72,7 +72,7 @@ const translations: Record<Language, Translations> = {
             learnMore: "詳しく見る",
         },
         features: {
-            title: "なぜChronosなのか？",
+            title: "Chronos でできること",
             subtitle: "予定づくりから日々の実績入力、チームでの共有まで、ひとつのアプリで。",
             items: [
                 {
@@ -88,7 +88,7 @@ const translations: Record<Language, Translations> = {
                     desc: "案件ごとのカンバンで、タスク・不具合・仕様変更・質問を管理。@メンションで受信箱に通知し、画像も添付できます。",
                 },
                 {
-                    title: "チームで共有（社内ネットワーク）",
+                    title: "社内ネットワークで共有",
                     desc: "1台をホストにして、メンバーが同じアプリから参加。参加はホストの承認制で、データはホストPCにのみ保存。クラウドは使いません。",
                 },
                 {
@@ -599,6 +599,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
             setLanguageState(savedLanguage);
         }
     }, []);
+
+    React.useEffect(() => { document.documentElement.lang = language; }, [language]);
 
     const setLanguage = (lang: Language) => {
         setLanguageState(lang);

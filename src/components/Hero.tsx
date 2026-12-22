@@ -1,50 +1,66 @@
 "use client";
 
-import { motion } from "framer-motion";
-import Link from "next/link";
+import { useEffect, useRef } from "react";
+import Image from "next/image";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { bindHero } from "./heroMotion";
 
-import GanttBackground from "./GanttBackground";
+export const release = "https://github.com/Rio-jp/ChronosOfficial-if/releases/latest/download/";
+
+export function Downloads({ secondary }: { secondary?: "features" | "why" }) {
+    const { t, language } = useLanguage();
+    return <div className="downloads">
+        <div className="action-row">
+            <a className="install" href={release + "Chronos-Setup.exe"} title={t.hero.download}>
+                <svg width="16" height="16" viewBox="0 0 17 17" fill="currentColor" aria-hidden>
+                    <path d="M0 0h8v8H0zM9 0h8v8H9zM0 9h8v8H0zM9 9h8v8H9z" />
+                </svg>
+                {language === "ja" ? "Windows 版を入手" : "Get for Windows"}
+            </a>
+            {secondary && <a href={"#" + secondary}>
+                {secondary === "features" ? t.nav.features : t.nav.screenshots}<ArrowUpRight size={16} />
+            </a>}
+        </div>
+        <a className="portable" href={release + "Chronos-Portable.zip"} title={t.hero.portableNote}>
+            {language === "ja" ? "インストール不要の ZIP 版" : "Portable version (ZIP)"} ↓
+        </a>
+    </div>;
+}
 
 export default function Hero() {
-    const { t } = useLanguage();
-
-    return (
-        <section className="relative flex min-h-screen flex-col items-center justify-center px-4 text-center overflow-hidden">
-            <GanttBackground />
-            <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, ease: "easeOut" }}
-                className="z-10 max-w-4xl"
-            >
-                <h1 className="mb-6 text-6xl font-bold tracking-tighter text-white md:text-8xl">
-                    <span className="bg-gradient-to-r from-cyan-400 to-purple-600 bg-clip-text text-transparent">
-                        {t.hero.title}
-                    </span>
-                </h1>
-                <p className="mb-8 text-xl text-gray-300 md:text-2xl whitespace-pre-wrap">
-                    {t.hero.subtitle}
-                </p>
-                <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-                    <a href="https://github.com/Rio-jp/ChronosOfficial-if/releases/latest/download/Chronos-Setup.exe" className="rounded-full bg-white px-8 py-3 text-lg font-semibold text-black transition hover:bg-gray-200">
-                        {t.hero.download}
-                    </a>
-                    <Link
-                        href="#features"
-                        className="rounded-full border border-white/20 bg-white/5 px-8 py-3 text-lg font-semibold text-white backdrop-blur-sm transition hover:bg-white/10"
-                    >
-                        {t.hero.learnMore}
-                    </Link>
+    const { t, language } = useLanguage();
+    const section = useRef<HTMLElement>(null);
+    const ja = language === "ja";
+    useEffect(() => bindHero(section.current!), []);
+    return <section className="hero animated" ref={section}>
+        <div className="hero-stage">
+            <canvas aria-hidden="true" />
+            <div className="wrap hero-inner">
+                <div className="intro">
+                    <div className="eyebrow">Local-first &nbsp; / &nbsp; Project management</div>
+                    <h1>Chronos</h1>
+                    <h2>{ja ? <>これまでの実績も、<br />これからの計画も。</> : <>See what’s done.<br />Plan what’s next.</>}</h2>
+                    <p>{ja ? <>チームの進捗が見える、<br />社内で使えるプロジェクト管理アプリ。</> : <>Track projects together.<br />Keep your data on your own network.</>}</p>
+                    <Downloads secondary="why" />
                 </div>
-                {/* インストールせずに使いたい人向け(展開して Chronos.exe を起動する zip) */}
-                <p className="mt-5 text-sm text-gray-400">
-                    <a href="https://github.com/Rio-jp/ChronosOfficial-if/releases/latest/download/Chronos-Portable.zip" className="font-medium text-cyan-300 underline-offset-4 transition hover:text-cyan-200 hover:underline">
-                        {t.hero.downloadPortable}
-                    </a>
-                    <span className="ml-2">{t.hero.portableNote}</span>
-                </p>
-            </motion.div>
-        </section>
-    );
+                <div className="timeline">
+                    {["Past", "Present", "Future"].map((time, i) => <div key={time}>
+                        <span>0{i + 1} &nbsp; {time}</span>
+                        {(ja ? ["実績を振り返る", "進捗をつかむ", "予定を立てる"] : ["Review work", "Track progress", "Plan ahead"])[i]}
+                    </div>)}
+                </div>
+            </div>
+            <div className="message">
+                <div className="eyebrow">Local-first &nbsp; / &nbsp; Project management</div>
+                <h2>{ja ? <>チームの時間を、<span>ひとつに。</span></> : <>One team. <span>One timeline.</span></>}</h2>
+                <p>{ja ? <>予定も実績も、ひとつのガントチャートに。<br />データは社内に置いたまま、チームで共有。</> : <>Compare plans and actuals on one Gantt chart.<br />Share it on your local network.</>}</p>
+                <Downloads secondary="features" />
+            </div>
+            <div className="product">
+                <Image src="/ChronosOfficial-if/screenshot-gantt.png" alt={t.showcase.items[0].title} width={1600} height={860} priority />
+            </div>
+            <button className="cue" aria-label={ja ? "次の画面へ" : "Next view"}><ArrowDown size={18} /></button>
+        </div>
+    </section>;
 }

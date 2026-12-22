@@ -8,13 +8,13 @@ export default function Privacy() {
     const { t } = useLanguage();
 
     return (
-        <main className="min-h-screen bg-black text-white selection:bg-cyan-500/30">
+        <main className="min-h-screen bg-[#080913] text-white selection:bg-indigo-500/30">
             <Navbar />
 
             {/* Background Gradient */}
             <div className="fixed inset-0 z-0 pointer-events-none">
-                <div className="absolute top-[-20%] left-[-10%] h-[600px] w-[600px] rounded-full bg-cyan-500/10 blur-[100px]" />
-                <div className="absolute bottom-[-20%] right-[-10%] h-[600px] w-[600px] rounded-full bg-purple-500/10 blur-[100px]" />
+                <div className="absolute top-[-20%] left-[-10%] h-[600px] w-[600px] rounded-full bg-indigo-500/10 blur-[100px]" />
+                <div className="absolute bottom-[-20%] right-[-10%] h-[600px] w-[600px] rounded-full bg-violet-500/10 blur-[100px]" />
             </div>
 
             <div className="relative z-10 mx-auto max-w-4xl px-6 py-32">
@@ -24,12 +24,12 @@ export default function Privacy() {
                     </h1>
                 </div>
 
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-xl md:p-12">
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-xl md:p-12">
                     <div className="space-y-12 text-gray-300 leading-relaxed">
                         {t.privacy.sections.map((section, index) => (
                             <section key={index} className="border-b border-white/5 pb-12 last:border-0 last:pb-0">
                                 <h2 className="mb-6 text-xl font-bold text-white md:text-2xl flex items-center gap-3">
-                                    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-sm font-mono text-cyan-400">
+                                    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-sm font-mono text-indigo-400">
                                         {index + 1}
                                     </span>
                                     {section.title.replace(/^\d+\.\s*/, '')}
@@ -38,7 +38,7 @@ export default function Privacy() {
                                     <p className="whitespace-pre-wrap text-base md:text-lg text-gray-400">
                                         {section.content.split(/(https?:\/\/[^\s]+)/g).map((part, i) =>
                                             part.match(/https?:\/\/[^\s]+/) ? (
-                                                <a key={i} href={part} target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">
+                                                <a key={i} href={part} target="_blank" rel="noopener noreferrer" className="text-indigo-400 hover:underline">
                                                     {part}
                                                 </a>
                                             ) : (
