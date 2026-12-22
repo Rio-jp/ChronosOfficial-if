@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Footer() {
@@ -11,6 +12,7 @@ export default function Footer() {
             <div className="mx-auto max-w-7xl px-6">
                 <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
                     <div className="flex items-center gap-2">
+                        <Image src="/ChronosOfficial-if/chronos.svg" alt="" width={28} height={28} />
                         <span className="text-xl font-bold text-white">Chronos</span>
                     </div>
                     <div className="flex gap-8 text-sm text-gray-400">

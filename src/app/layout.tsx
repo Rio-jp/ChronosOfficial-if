@@ -9,7 +9,8 @@ export const metadata: Metadata = {
   title: "Chronos - Local-First Gantt Chart",
   description: "Secure, high-performance project management tool.",
   icons: {
-    icon: "/ChronosOfficial-if/icon.png",
+    icon: "/ChronosOfficial-if/icon.ico",
+    apple: "/ChronosOfficial-if/icon.png",
   },
 };
 
