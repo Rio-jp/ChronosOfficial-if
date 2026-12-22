@@ -1,15 +1,15 @@
 "use client";
 
 import { motion, useMotionValue, useMotionTemplate, animate } from "framer-motion";
-import { Shield, Zap, Globe, Share2, FileSpreadsheet, Layout } from "lucide-react";
+import { Users, Zap, Globe, Ticket, FileSpreadsheet, Layout } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 const icons = [
     <Layout key="layout" className="h-8 w-8 text-cyan-400" />,
     <Zap key="zap" className="h-8 w-8 text-yellow-400" />,
-    <Shield key="shield" className="h-8 w-8 text-green-400" />,
+    <Ticket key="ticket" className="h-8 w-8 text-green-400" />,
+    <Users key="users" className="h-8 w-8 text-purple-400" />,
     <FileSpreadsheet key="excel" className="h-8 w-8 text-emerald-400" />,
-    <Share2 key="share" className="h-8 w-8 text-purple-400" />,
     <Globe key="globe" className="h-8 w-8 text-blue-400" />,
 ];
 

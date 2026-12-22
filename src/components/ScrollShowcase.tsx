@@ -7,14 +7,16 @@ import { useLanguage } from "@/context/LanguageContext";
 
 const images = [
     "/ChronosOfficial-if/screenshot-gantt.png",
+    "/ChronosOfficial-if/screenshot-home.png",
+    "/ChronosOfficial-if/screenshot-tickets.png",
     "/ChronosOfficial-if/screenshot-summary.png",
-    "/ChronosOfficial-if/screenshot-task.png",
 ];
 
 const colors = [
     "from-cyan-500/20 to-blue-500/20",
     "from-purple-500/20 to-pink-500/20",
     "from-emerald-500/20 to-teal-500/20",
+    "from-orange-500/20 to-amber-500/20",
 ];
 
 export default function ScrollShowcase() {
@@ -47,7 +49,7 @@ export default function ScrollShowcase() {
                                             src={images[index]}
                                             alt={item.title}
                                             fill
-                                            className="object-cover"
+                                            className="object-contain"
                                         />
                                         <div className={`absolute inset-0 bg-gradient-to-br ${colors[index]} opacity-20 mix-blend-overlay`} />
                                     </div>
@@ -76,7 +78,7 @@ export default function ScrollShowcase() {
                                             src={images[activeIndex]}
                                             alt={t.showcase.items[activeIndex].title}
                                             fill
-                                            className="object-cover"
+                                            className="object-contain"
                                         />
                                         {/* Gradient Overlay based on item color */}
                                         <div className={`absolute inset-0 bg-gradient-to-br ${colors[activeIndex]} opacity-20 mix-blend-overlay`} />

@@ -63,53 +63,57 @@ const translations: Record<Language, Translations> = {
         },
         hero: {
             title: "Chronos",
-            subtitle: "完全ローカル。爆速動作。究極のセキュリティ。\n複数プロジェクト管理のための次世代ガントチャート。",
+            subtitle: "データは社内に置いたまま、チームで使える。\nガントチャートで複数案件の予定と実績をまとめて管理。",
             download: "Windows x64 版をダウンロード",
             learnMore: "詳しく見る",
         },
         features: {
             title: "なぜChronosなのか？",
-            subtitle: "スピード、セキュリティ、そしてコントロールを求めるプロフェッショナルのために。",
+            subtitle: "予定づくりから日々の実績入力、チームでの共有まで、ひとつのアプリで。",
             items: [
                 {
-                    title: "複数プロジェクト一元管理",
-                    desc: "複数のプロジェクトを単一のガントチャートで同時に管理。依存関係やボトルネックを一目で把握。",
+                    title: "ガントチャートと自動計算",
+                    desc: "メンバー別・案件別・工程別に切り替え、日・週で表示。工数と割当率、祝日から終了日を自動計算し、後続の工程も自動でずらします。",
                 },
                 {
-                    title: "圧倒的なパフォーマンス",
-                    desc: "スピードを追求した設計。クラウドベースのツールとは一線を画す、瞬時の操作感。",
+                    title: "ホームと入力漏れ検知",
+                    desc: "今日の作業をその場で実績入力。入力漏れを見つけて、Windows の通知でお知らせします。",
                 },
                 {
-                    title: "完全ローカル & セキュア",
-                    desc: "データはあなたのデバイスから出ることはありません。インターネット接続も不要です。",
+                    title: "チケット管理",
+                    desc: "案件ごとのカンバンで、タスク・不具合・仕様変更・質問を管理。@メンションで受信箱に通知し、画像も添付できます。",
+                },
+                {
+                    title: "チームで共有（社内ネットワーク）",
+                    desc: "1台をホストにして、メンバーが同じアプリから参加。参加はホストの承認制で、データはホストPCにのみ保存。クラウドは使いません。",
                 },
                 {
                     title: "Excelエクスポート",
-                    desc: "プロジェクトデータをExcelにシームレスにエクスポート。報告や分析に活用できます。",
+                    desc: "案件一覧・WBS・メンバー別負荷をExcelに出力。報告や分析にそのまま使えます。",
                 },
                 {
-                    title: "プライベート共有",
-                    desc: "外部クラウドのリスクなしに、プライベートネットワーク内でブラウザ経由の共有が可能。",
-                },
-                {
-                    title: "多言語対応",
-                    desc: "日本語、英語、中国語、韓国語、フランス語、ドイツ語をネイティブサポート。",
+                    title: "多言語・テーマ対応",
+                    desc: "日本語、英語、中国語、韓国語、フランス語、ドイツ語に対応。ライト/ダークテーマも選べます。",
                 },
             ],
         },
         showcase: {
             items: [
                 {
-                    title: "統合ガントチャート",
-                    desc: "複数のプロジェクトを一つのタイムラインで可視化。ポートフォリオ全体の進捗を直感的に把握できます。",
+                    title: "ガントチャート",
+                    desc: "複数の案件を一つのタイムラインで可視化。終了日は自動計算され、予定の変更も後続の工程に反映されます。",
                 },
                 {
-                    title: "プロジェクトサマリー",
-                    desc: "進捗率、CPI、リソース状況を俯瞰。リアルタイムな指標でデータドリブンな意思決定を。",
+                    title: "ホーム",
+                    desc: "今日の作業、入力漏れ、自分のチケット、通知、今週・来週の予定をひと目で。その場で実績を入力できます。",
                 },
                 {
-                    title: "詳細タスク管理",
-                    desc: "タスクレベルまでドリルダウン。予実管理、生産性、詳細スケジュールを精密にコントロール。",
+                    title: "チケットボード",
+                    desc: "案件ごとのカンバンでタスクや不具合を管理。担当者の割り当てや @メンション通知にも対応します。",
+                },
+                {
+                    title: "実績サマリー",
+                    desc: "案件ごとの実績工数と残り・超過、計画と実績の負荷割合をグラフで確認できます。",
                 },
             ],
         },
@@ -118,15 +122,15 @@ const translations: Record<Language, Translations> = {
             items: [
                 {
                     title: "01 セキュリティを重視する企業",
-                    desc: "機密性の高いプロジェクトを管理する企業に最適。データが外部サーバーに送信されることがないため、情報漏洩のリスクを最小限に抑えられます。",
+                    desc: "機密性の高いプロジェクトを管理する企業に最適。データはクラウドに置かず、自分のPCまたは社内ネットワーク内のホストPCにのみ保存されるため、情報漏洩のリスクを抑えられます。",
                 },
                 {
                     title: "02 複数プロジェクトを並行管理するチーム",
                     desc: "担当者別・案件別のガントチャート表示により、誰がどのプロジェクトにどれだけの時間を割いているかを一目で把握。リソース配分の最適化が可能です。",
                 },
                 {
-                    title: "03 オフライン環境で作業する現場",
-                    desc: "インターネット接続が不安定な環境や、セキュリティポリシーでクラウドサービスが使えない現場でも、問題なくプロジェクト管理が行えます。",
+                    title: "03 クラウドを使えない現場",
+                    desc: "クラウドサービスが使えない現場でも、社内ネットワークだけでプロジェクト管理が行えます。インターネットを使うのは、アプリの更新確認のときだけです。",
                 },
                 {
                     title: "04 多国籍チームでの協働",
@@ -141,7 +145,7 @@ const translations: Record<Language, Translations> = {
         metrics: {
             local: { value: "100%", label: "ローカルデータ管理" },
             cost: { value: "0円", label: "月額費用" },
-            offline: { value: "オフライン", label: "インターネット不要" },
+            offline: { value: "LAN内", label: "社内ネットワークで完結" },
             projects: { value: "無制限", label: "プロジェクト数" },
         },
         footer: {
@@ -152,7 +156,7 @@ const translations: Record<Language, Translations> = {
         },
         privacy: {
             title: "プライバシーポリシー",
-            lastUpdated: "最終更新日: 2025年11月1日",
+            lastUpdated: "最終更新日: 2026年12月22日",
             sections: [
                 {
                     title: "1. はじめに",
@@ -160,10 +164,10 @@ const translations: Record<Language, Translations> = {
                 },
                 {
                     title: "2. データの保存場所",
-                    content: "本アプリケーションは、完全にローカル環境で動作するデスクトップアプリケーションです。",
+                    content: "本アプリケーションは、ローカル環境で動作するデスクトップアプリケーションです。",
                     items: [
-                        "すべてのプロジェクトデータは、ユーザーのコンピューター内にのみ保存されます",
-                        "データが外部のサーバーやクラウドに送信されることは一切ありません",
+                        "すべてのプロジェクトデータは、ユーザーのコンピューター内（チーム機能を使う場合は、ホストとなるコンピューター内）にのみ保存されます",
+                        "データが外部のサーバーやクラウドに送信されることはありません",
                         "開発者を含む第三者がユーザーのデータにアクセスすることはできません",
                     ],
                 },
@@ -179,11 +183,22 @@ const translations: Record<Language, Translations> = {
                 },
                 {
                     title: "4. ネットワーク機能について",
-                    content: "本アプリケーションは、アプリケーション起動中のみ、同一ネットワーク内の端末からブラウザでアクセスできる機能を提供します。",
+                    content: "本アプリケーションは、アプリケーション起動中のみ、同一ネットワーク内の端末と通信する以下の機能を提供します。",
                     items: [
-                        "この機能は完全にローカルネットワーク内でのみ動作します",
-                        "インターネット経由での外部アクセスはできません",
-                        "データがインターネット上に送信されることはありません",
+                        "チーム機能：1台のコンピューターをホストとし、同じネットワーク内のメンバーが、ホストのアドレスと参加コードを使って参加します。ホストの承認が必要で、データはホストのコンピューターにのみ保存されます",
+                        "ブラウザ共有：同一ネットワーク内の端末からブラウザでアクセスできます（パスワードで保護）",
+                        "これらの機能は完全にローカルネットワーク内でのみ動作し、インターネット経由での外部アクセスはできません",
+                        "プロジェクトデータがインターネット上に送信されることはありません",
+                    ],
+                },
+                {
+                    title: "4-2. アップデートの確認",
+                    content: "本アプリケーションは、起動時およびユーザーが手動で実行したときに、新しいバージョンがあるかを確認します。",
+                    items: [
+                        "確認先は、本リポジトリ（Rio-jp/ChronosOfficial-if）の GitHub Releases です",
+                        "通常の HTTPS リクエストでバージョン情報と更新用インストーラーを取得するだけで、ユーザーのデータやプロジェクト情報は送信されません",
+                        "アクセスの記録は、GitHub のプライバシーに関する方針に従って GitHub 側で取り扱われる場合があります",
+                        "これが本アプリケーションがインターネットに接続する唯一の機能であり、それ以外の機能はインターネット接続なしで動作します",
                     ],
                 },
                 {
@@ -199,7 +214,7 @@ const translations: Record<Language, Translations> = {
                     content: "本アプリケーションは、ユーザーのデータを保護するため、以下の措置を講じています。",
                     items: [
                         "データは全てユーザーのローカル環境に保存されます",
-                        "外部への通信機能は実装されていません",
+                        "インターネットへの通信は、アップデートの確認・取得のみです（詳細は第4条）",
                         "定期的なセキュリティアップデートを提供します",
                     ],
                 },
@@ -223,7 +238,7 @@ const translations: Record<Language, Translations> = {
         },
         terms: {
             title: "利用規約",
-            lastUpdated: "最終更新日: 2025年11月1日",
+            lastUpdated: "最終更新日: 2026年12月22日",
             sections: [
                 {
                     title: "第1条（適用）",
@@ -278,7 +293,7 @@ const translations: Record<Language, Translations> = {
                 },
                 {
                     title: "第9条（アップデートと変更）",
-                    content: "開発者は、事前の通知なく、本アプリケーションの機能を追加、変更、または削除する権利を留保します。また、本アプリケーションのサポートを予告なく終了する場合があります。",
+                    content: "開発者は、事前の通知なく、本アプリケーションの機能を追加、変更、または削除する権利を留保します。本アプリケーションは、起動時または手動で新しいバージョンを確認し、ユーザーの操作に応じて更新版をダウンロードして適用することがあります。また、本アプリケーションのサポートを予告なく終了する場合があります。",
                 },
                 {
                     title: "第10条（利用規約の変更）",
@@ -308,53 +323,57 @@ const translations: Record<Language, Translations> = {
         },
         hero: {
             title: "Chronos",
-            subtitle: "Local-First. Instant Speed. Ultimate Security.\nThe next generation Gantt chart for multi-project management.",
+            subtitle: "Keep your data in-house and still work as a team.\nManage plans and actuals for multiple projects in one Gantt chart.",
             download: "Download for Windows x64",
             learnMore: "Learn More",
         },
         features: {
             title: "Why Chronos?",
-            subtitle: "Designed for professionals who demand speed, security, and control.",
+            subtitle: "From planning to daily progress entry to team sharing, all in one app.",
             items: [
                 {
-                    title: "Multi-Project Gantt",
-                    desc: "Manage multiple projects simultaneously in a single, unified Gantt chart view.",
+                    title: "Gantt Chart with Auto-Calculation",
+                    desc: "Switch between member, project, and phase views by day or week. End dates are calculated from effort, allocation rate, and holidays, and later phases shift automatically.",
                 },
                 {
-                    title: "Instant Performance",
-                    desc: "Built for speed. Operations are instantaneous, unlike cloud-based alternatives.",
+                    title: "Home & Missing-Entry Alerts",
+                    desc: "Enter today's actuals right on the Home screen. Chronos detects missing entries and reminds you with Windows notifications.",
                 },
                 {
-                    title: "100% Local & Secure",
-                    desc: "Your data never leaves your device. No internet connection required.",
+                    title: "Ticket Management",
+                    desc: "A kanban board per project for tasks, bugs, spec changes, and questions. @mentions land in an inbox, and images can be attached.",
+                },
+                {
+                    title: "Team Sharing on Your LAN",
+                    desc: "One PC acts as the host and members join from the same app, with host approval. Data stays on the host PC. No cloud involved.",
                 },
                 {
                     title: "Excel Export",
-                    desc: "Seamlessly export your project data to Excel for reporting and analysis.",
+                    desc: "Export the project list, WBS, and per-member workload to Excel for reporting and analysis.",
                 },
                 {
-                    title: "Private Sharing",
-                    desc: "Share access within your private network via browser without external cloud risks.",
-                },
-                {
-                    title: "Multi-Language",
-                    desc: "Native support for Japanese, English, Chinese, Korean, French, and German.",
+                    title: "Multi-Language & Themes",
+                    desc: "Japanese, English, Chinese, Korean, French, and German, with light and dark themes.",
                 },
             ],
         },
         showcase: {
             items: [
                 {
-                    title: "Unified Gantt Chart",
-                    desc: "Visualize multiple projects in a single, cohesive timeline. Spot dependencies and bottlenecks instantly across your entire portfolio.",
+                    title: "Gantt Chart",
+                    desc: "Visualize multiple projects on a single timeline. End dates are calculated automatically, and schedule changes carry over to later phases.",
                 },
                 {
-                    title: "Project Summary",
-                    desc: "Get a high-level overview of progress, CPI, and resource allocation. Make data-driven decisions with real-time metrics.",
+                    title: "Home",
+                    desc: "Today's tasks, missing entries, your tickets, notifications, and this and next week's plans at a glance, with inline progress entry.",
                 },
                 {
-                    title: "Deep Dive Details",
-                    desc: "Drill down into specific tasks. Manage actuals, productivity, and detailed schedules with precision.",
+                    title: "Ticket Board",
+                    desc: "Manage tasks and bugs on a per-project kanban board, with assignees and @mention notifications.",
+                },
+                {
+                    title: "Actuals Summary",
+                    desc: "See actual vs. remaining and overrun hours per project, plus planned and actual workload shares in charts.",
                 },
             ],
         },
@@ -363,15 +382,15 @@ const translations: Record<Language, Translations> = {
             items: [
                 {
                     title: "01 Security-Conscious Enterprises",
-                    desc: "Ideal for companies managing highly confidential projects. Since data is never sent to external servers, the risk of information leakage is minimized.",
+                    desc: "Ideal for companies managing highly confidential projects. Data is not placed in the cloud; it stays on your own PC or the host PC inside your network, which keeps the risk of leakage low.",
                 },
                 {
                     title: "02 Teams Managing Multiple Projects",
                     desc: "Gantt chart views by person and project allow you to see at a glance who is spending how much time on which project. Optimization of resource allocation is possible.",
                 },
                 {
-                    title: "03 Fieldwork in Offline Environments",
-                    desc: "Project management can be performed without problems even in environments with unstable internet connections or where cloud services cannot be used.",
+                    title: "03 Sites Where the Cloud Is Off-Limits",
+                    desc: "Manage projects on your internal network alone, even where cloud services cannot be used. The internet is used only to check for app updates.",
                 },
                 {
                     title: "04 Collaboration in Multinational Teams",
@@ -386,7 +405,7 @@ const translations: Record<Language, Translations> = {
         metrics: {
             local: { value: "100%", label: "Local Data Management" },
             cost: { value: "$0", label: "Monthly Cost" },
-            offline: { value: "Offline", label: "No Internet Required" },
+            offline: { value: "LAN", label: "Works on Your Own Network" },
             projects: { value: "Unlimited", label: "Projects" },
         },
         footer: {
@@ -397,7 +416,7 @@ const translations: Record<Language, Translations> = {
         },
         privacy: {
             title: "Privacy Policy",
-            lastUpdated: "Last Updated: November 1, 2025",
+            lastUpdated: "Last Updated: December 22, 2026",
             sections: [
                 {
                     title: "1. Introduction",
@@ -405,10 +424,10 @@ const translations: Record<Language, Translations> = {
                 },
                 {
                     title: "2. Data Storage Location",
-                    content: "This Application is a desktop application that operates entirely in a local environment.",
+                    content: "This Application is a desktop application that operates in a local environment.",
                     items: [
-                        "All project data is stored only on the user's computer.",
-                        "Data is never sent to external servers or the cloud.",
+                        "All project data is stored only on the user's computer (or, when the team feature is used, on the host computer).",
+                        "Data is not sent to external servers or the cloud.",
                         "Third parties, including the developer, cannot access user data.",
                     ],
                 },
@@ -424,11 +443,22 @@ const translations: Record<Language, Translations> = {
                 },
                 {
                     title: "4. Network Functions",
-                    content: "This Application provides a feature to access via a browser from devices within the same network only while the application is running.",
+                    content: "While the application is running, it provides the following features that communicate with devices on the same network:",
                     items: [
-                        "This feature operates entirely within the local network.",
-                        "External access via the internet is not possible.",
-                        "Data is never transmitted over the internet.",
+                        "Team feature: one computer acts as the host, and members on the same network join using the host's address and a join code. Host approval is required, and data is stored only on the host computer.",
+                        "Browser sharing: devices on the same network can access the application via a browser (password protected).",
+                        "These features operate only within the local network; external access via the internet is not possible.",
+                        "Project data is never transmitted over the internet.",
+                    ],
+                },
+                {
+                    title: "4-2. Update Check",
+                    content: "At startup and when the user runs it manually, this Application checks whether a new version is available.",
+                    items: [
+                        "It connects to the GitHub Releases of this repository (Rio-jp/ChronosOfficial-if).",
+                        "It only makes ordinary HTTPS requests to fetch version information and the update installer. No user data or project information is sent.",
+                        "GitHub may log access according to its own privacy policy.",
+                        "This is the only feature that connects to the internet; everything else works without an internet connection.",
                     ],
                 },
                 {
@@ -444,7 +474,7 @@ const translations: Record<Language, Translations> = {
                     content: "This Application takes the following measures to protect user data:",
                     items: [
                         "All data is stored in the user's local environment.",
-                        "No external communication functions are implemented.",
+                        "Internet communication is limited to checking for and downloading updates (see Section 4).",
                         "Regular security updates are provided.",
                     ],
                 },
@@ -468,7 +498,7 @@ const translations: Record<Language, Translations> = {
         },
         terms: {
             title: "Terms of Service",
-            lastUpdated: "Last Updated: November 1, 2025",
+            lastUpdated: "Last Updated: December 22, 2026",
             sections: [
                 {
                     title: "Article 1 (Application)",
@@ -523,7 +553,7 @@ const translations: Record<Language, Translations> = {
                 },
                 {
                     title: "Article 9 (Updates and Changes)",
-                    content: "The Developer reserves the right to add, change, or remove functions of this Application without prior notice. In addition, support for this Application may be terminated without notice.",
+                    content: "The Developer reserves the right to add, change, or remove functions of this Application without prior notice. This Application may check for new versions at startup or on demand, and may download and apply updates in response to the user's actions. In addition, support for this Application may be terminated without notice.",
                 },
                 {
                     title: "Article 10 (Changes to Terms of Service)",
