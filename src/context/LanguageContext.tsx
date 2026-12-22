@@ -15,6 +15,8 @@ type Translations = {
         title: string;
         subtitle: string;
         download: string;
+        downloadPortable: string;
+        portableNote: string;
         learnMore: string;
     };
     features: {
@@ -64,7 +66,9 @@ const translations: Record<Language, Translations> = {
         hero: {
             title: "Chronos",
             subtitle: "データは社内に置いたまま、チームで使える。\nガントチャートで複数案件の予定と実績をまとめて管理。",
-            download: "Windows x64 版をダウンロード",
+            download: "インストール版をダウンロード（Windows x64）",
+            downloadPortable: "ポータブル版（zip）をダウンロード",
+            portableNote: "インストール不要。展開して Chronos.exe を起動します。",
             learnMore: "詳しく見る",
         },
         features: {
@@ -324,7 +328,9 @@ const translations: Record<Language, Translations> = {
         hero: {
             title: "Chronos",
             subtitle: "Keep your data in-house and still work as a team.\nManage plans and actuals for multiple projects in one Gantt chart.",
-            download: "Download for Windows x64",
+            download: "Download installer (Windows x64)",
+            downloadPortable: "Download portable version (zip)",
+            portableNote: "No installation needed. Unzip and run Chronos.exe.",
             learnMore: "Learn More",
         },
         features: {

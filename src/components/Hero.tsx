@@ -37,6 +37,13 @@ export default function Hero() {
                         {t.hero.learnMore}
                     </Link>
                 </div>
+                {/* インストールせずに使いたい人向け(展開して Chronos.exe を起動する zip) */}
+                <p className="mt-5 text-sm text-gray-400">
+                    <a href="https://github.com/Rio-jp/ChronosOfficial-if/releases/latest/download/Chronos-Portable.zip" className="font-medium text-cyan-300 underline-offset-4 transition hover:text-cyan-200 hover:underline">
+                        {t.hero.downloadPortable}
+                    </a>
+                    <span className="ml-2">{t.hero.portableNote}</span>
+                </p>
             </motion.div>
         </section>
     );
